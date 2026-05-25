@@ -1,0 +1,222 @@
+# Flutter
+*.dart.js
+*.dart.snapshot
+*.info.json
+*.js
+*.js.map
+*.part.js
+*.part.js.map
+*.precompiled.js
+*.precompiled.js.map
+*.release.js
+*.release.js.map
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+.pubspec.lock
+build/
+flutter_export_environment.sh
+flutter_plugins/
+Generated.xcconfig
+gradle/
+gradlew
+gradlew.bat
+local.properties
+symlinks/
+.vscode/
+
+# Android
+android/.gradle/
+android/.idea/
+android/app/build/
+android/build/
+android/captures/
+android/gradle/wrapper/gradle-wrapper.jar
+android/local.properties
+android/key.properties
+android/key.jks
+*.jks
+*.keystore
+
+# iOS
+ios/.generated/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Pods/
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Runner.xcodeproj/project.xcworkspace/xcuserdata/
+ios/Runner.xcodeproj/xcuserdata/
+ios/Runner.xcworkspace/xcuserdata/
+ios/Runner.xcworkspace/xcshareddata/
+ios/Runner/Assets.car
+ios/Runner/App.framework/
+ios/Runner/Flutter.framework/
+ios/Runner/Flutter.podspec
+ios/Runner/FlutterPluginRegistrant/
+ios/Runner/Generated/
+ios/Runner/Info.plist
+ios/Runner/main.m
+ios/Runner/Runner-Bridging-Header.h
+ios/Runner/Runner.app.dSYM/
+ios/Runner/Runner.app/
+ios/Runner/Runner.entitlements
+ios/Runner/Runner.xcodeproj/project.pbxproj
+ios/Runner/Runner.xcodeproj/xcshareddata/
+ios/Runner/Runner.xcworkspace/contents.xcworkspacedata
+ios/Runner/Runner.xcworkspace/xcshareddata/
+ios/Runner/Runner.xcworkspace/xcuserdata/
+ios/Runner/Runner.xcworkspace/xcshareddata/
+ios/Runner/Runner.xcworkspace/xcuserdata/
+
+# Web
+web/.dart_tool/
+web/build/
+
+# macOS
+macos/.symlinks/
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/Flutter/ephemeral/
+macos/Pods/
+macos/Runner/Assets.xcassets/
+macos/Runner/Base.lproj/
+macos/Runner/DerivedData/
+macos/Runner/Flutter/
+macos/Runner/FlutterMacOS.framework/
+macos/Runner/GeneratedPluginRegistrant.swift
+macos/Runner/Pods/
+
+# Linux
+linux/.dart_tool/
+linux/build/
+linux/flutter/
+linux/flutter/generated_plugin_registrant.cc
+linux/flutter/generated_plugin_registrant.h
+linux/flutter/generated_plugins.cmake
+
+# Windows
+windows/.dart_tool/
+windows/build/
+windows/flutter/
+windows/flutter/generated_plugin_registrant.cc
+windows/flutter/generated_plugin_registrant.h
+windows/flutter/generated_plugins.cmake
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+firebase.json
+firebaserc
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+.env.test
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Vuepress build output
+.vuepress/dist6
+
+# Serverless directories
+.serverless/
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# Temporary folders
+tmp/
+temp/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project files
+*.swp
+*.swo
+*~
